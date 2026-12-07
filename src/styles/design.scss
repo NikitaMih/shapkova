@@ -62,7 +62,7 @@ body { line-height: 1.6; }
     text-decoration: none;
     white-space: nowrap;
 }
-.menu__brand span { font-style: italic; }
+.menu__brand--spacer { visibility: hidden; }
 .header .menu__list { display: flex; gap: 32px; }
 .header .menu__list a {
     padding: 4px 0;
@@ -98,7 +98,7 @@ body { line-height: 1.6; }
 .header__eyebrow {
     margin-bottom: 24px;
     color: #e0c3ad;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 700;
     letter-spacing: .18em;
     text-transform: uppercase;
@@ -113,7 +113,7 @@ body { line-height: 1.6; }
     line-height: .94;
     animation: hero-rise .9s .08s both;
 }
-.header .title span { display: block; font-style: italic; font-weight: 400; }
+.header .title span { display: block; font-weight: 400; }
 .header .text {
     max-width: 470px;
     margin: 32px 0 34px;
@@ -208,7 +208,7 @@ body { line-height: 1.6; }
     .header .menu__list { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px 20px; }
     .header .menu__list a { width: auto; padding: 2px 0; font-size: 12px; }
     .header .header__content { width: calc(100% - 44px); padding: 55px 0 110px; text-align: left; }
-    .header__eyebrow { font-size: 11px; }
+    .header__eyebrow { font-size: 12px; letter-spacing: .14em; }
     .header .title { font-size: clamp(58px, 13vw, 86px); }
     .header .text { max-width: 430px; margin: 28px 0 30px; font-size: 17px; }
     .header .pay_link { width: auto; margin: 0; }

@@ -22,3 +22,24 @@ if (expandableList && expandButton) {
     expandButton.setAttribute('aria-expanded', String(isExpanded));
   });
 }
+
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const revealElements = document.querySelectorAll(
+    '.about__img, .about__block, .services > .section-kicker, .services__title, .services__intro, .service, .contacts > .section-kicker, .contacts__title, .contacts__intro, .contacts__phone, .contacts__wrapper, .information > .section-kicker, .information__title, .information__block'
+  );
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+  revealElements.forEach((element) => {
+    element.classList.add('reveal');
+    observer.observe(element);
+  });
+  document.documentElement.classList.add('motion-ready');
+}
